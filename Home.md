@@ -15,7 +15,7 @@ If your already using Linuxserver.io Readarr container (develop tag), you can si
 
 ### Scripts:
 
-This project has 6 main scripts that provide additional features and quality of life improvements:
+This project has 3 main scripts that provide additional features and quality of life improvements:
 
 * [AutoConfig.bash](https://github.com/RandomNinjaAtk/docker-readarr-extended/wiki/AutoConfig.bash)
 * [PlexNotify.bash](https://github.com/RandomNinjaAtk/docker-readarr-extended/wiki/PlexNotify.bash)
